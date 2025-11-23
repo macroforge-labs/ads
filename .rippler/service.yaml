@@ -1,0 +1,3 @@
+service: ads
+dependencies:
+  - billing\n  - profile
